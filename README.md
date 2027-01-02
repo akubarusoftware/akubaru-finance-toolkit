@@ -30,3 +30,10 @@ See [METHODS.md](METHODS.md) for assumptions, input schema, limitations and test
 Initial research release, intended for reproducibility and collaboration. No calibration claims and no live trading, orders, credentials, private strategies, or real market datasets. Contributions should include deterministic tests and describe data rights and assumptions. Do not submit private information.
 
 License: MIT, applying only to this standalone toolkit. 
+
+
+## Contact & collaboration
+
+**AKUBARU SOFTWARE** — Business inquiries, partnerships, sponsorships and collaboration: [akubarusoftware@gmail.com](mailto:akubarusoftware@gmail.com).
+
+For bug reports and feature requests, use the repository’s Issues tab. Please do not post passwords, private data or security-sensitive information in public discussions.
